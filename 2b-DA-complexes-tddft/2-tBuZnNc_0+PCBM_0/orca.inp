@@ -1,0 +1,26 @@
+! UKS CAM-B3LYP D3BJ 6-311G(d,p) Opt 
+  
+%maxcore 4000
+%pal
+        nprocs 52
+        end
+
+%plots
+        dim1 100
+        dim2 100
+        dim3 100
+        Format CUBE
+        SpinDens("spindensity");
+        ElDens("electrondensity");
+        # Request specific orbitals 
+        MO("Orbital-493a.cube",493,0); # HOMO-1 alpha 
+        MO("Orbital-493b.cube",493,1); # HOMO-1 beta 
+        MO("Orbital-494a.cube",494,0); # HOMO alpha 
+        MO("Orbital-494b.cube",494,1); # HOMO beta 
+        MO("Orbital-495a.cube",495,0); # LUMO alpha 
+        MO("Orbital-495b.cube",495,1); # LUMO beta 
+        MO("Orbital-496a.cube",496,0); # LUMO+1 alpha 
+        MO("Orbital-496b.cube",496,1); # LUMO+1 beta 
+        End
+
+* xyzfile 0 1 2-tBuZnNc_0+PCBM_0.xyz
